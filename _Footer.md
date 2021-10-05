@@ -1,1 +1,4 @@
-![Diagrama de Arquitetura](https://github.com/alex-girao/fiap-cartola-atividade-fase-1/blob/main/imagens/fluxo/diagrama_arquitetura_imagem.png?raw=true)
+FIAP | 5ABDO - 2021/2022 | Grupo A - Fase 1
+* [Alex Girão](https://github.com/alex-girao) 
+* [Henrique de souza](https://github.com/herinriquevhs)
+* [Leonardo Zimmer](https://github.com/llzimmer)
